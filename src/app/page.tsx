@@ -33,25 +33,40 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative h-[60vh] md:h-[70vh] w-full flex items-center justify-center text-center">
-            <div className="absolute inset-0 bg-primary/20 z-10"/>
-            <Image
-                src="https://picsum.photos/1600/900"
-                alt="Electrical supplies"
-                fill
-                className="object-cover"
-                priority
-                data-ai-hint="electrical supplies"
-            />
-            <div className="relative z-20 container px-4 text-primary-foreground">
-                <h1 className="text-4xl md:text-6xl font-bold tracking-tighter !text-background shadow-lg mb-4">Powering Your World</h1>
-                <p className="max-w-2xl mx-auto text-lg md:text-xl !text-background/90 shadow-lg mb-8">
-                    Your trusted partner for high-quality electrical components and tools.
-                </p>
-                <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                    Shop Now <ArrowRight className="ml-2 h-5 w-5" />
-                </Button>
+        <section className="bg-gradient-to-r from-[#00647e] to-[#009393] text-white">
+          <div className="container mx-auto px-4 lg:px-8">
+            <div className="flex flex-col md:flex-row items-center gap-8 py-12 md:py-20">
+              <div className="md:w-1/2 text-center md:text-left">
+                <div className="inline-block bg-white/90 backdrop-blur-sm rounded-xl p-8 md:p-12 shadow-2xl">
+                  <p className="text-gray-600 font-medium">High-end products</p>
+                  <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mt-2">
+                    Safe Electrical Tools
+                  </h1>
+                  <h2 className="text-4xl lg:text-5xl font-bold text-gray-900">
+                    for <span className="text-[#009393]">Your life</span>
+                  </h2>
+                  <Button className="mt-8 bg-gray-800 text-white hover:bg-gray-700">
+                    Shop Electric Items <ArrowRight className="ml-2" />
+                  </Button>
+                </div>
+                <div className="flex justify-center md:justify-start gap-2 mt-8">
+                    <button className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center bg-white text-[#009393] font-bold">1</button>
+                    <button className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center">2</button>
+                    <button className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center">3</button>
+                </div>
+              </div>
+              <div className="md:w-1/2 mt-8 md:mt-0">
+                <Image
+                  src="https://picsum.photos/600/500"
+                  alt="Electrical toolkit"
+                  width={600}
+                  height={500}
+                  className="rounded-lg shadow-xl"
+                  data-ai-hint="electric toolkit"
+                />
+              </div>
             </div>
+          </div>
         </section>
 
         {/* Category Browsing */}
