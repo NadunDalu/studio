@@ -6,8 +6,8 @@ export function HeroSection() {
     return (
         <section className="relative bg-gradient-to-r from-[#00647e] to-[#009393] text-white overflow-hidden">
             <div className="container mx-auto px-4 lg:px-8 py-16 md:py-24">
-                <div className="relative flex flex-col items-center justify-center">
-                    <div className="relative z-10 bg-white rounded-2xl shadow-2xl p-8 md:p-12 lg:w-4/5 w-full text-center">
+                <div className="relative flex flex-col md:flex-row items-center justify-center">
+                    <div className="relative z-10 bg-white rounded-2xl shadow-2xl p-8 md:p-12 lg:w-4/5 w-full text-center md:text-left">
                         <p className="text-gray-600 font-medium">High-end products</p>
                         <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mt-2">
                         Safe Electrical Tools
@@ -15,11 +15,11 @@ export function HeroSection() {
                         <h2 className="text-4xl lg:text-5xl font-bold text-gray-900">
                         for <span className="text-[#009393]">Your life</span>
                         </h2>
-                        <Button className="mt-8 bg-gray-800 text-white hover:bg-gray-700 mx-auto">
+                        <Button className="mt-8 bg-gray-800 text-white hover:bg-gray-700 mx-auto md:mx-0">
                         Shop Electric Items <ArrowRight className="ml-2" />
                         </Button>
                     </div>
-                    <div className="relative z-20 mt-8 lg:mt-0 w-full lg:w-3/5 lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:right-0">
+                    <div className="relative z-20 mt-8 md:mt-0 w-full lg:w-3/5 md:absolute md:top-1/2 md:-translate-y-1/2 md:right-0">
                         <Image
                         src="https://picsum.photos/800/600"
                         alt="Electrical toolkit"
