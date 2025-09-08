@@ -36,7 +36,7 @@ export default function Home() {
         <section className="relative bg-gradient-to-r from-[#00647e] to-[#009393] text-white overflow-hidden">
           <div className="container mx-auto px-4 lg:px-8 py-16 md:py-24">
             <div className="relative">
-              <div className="relative z-10 bg-white rounded-2xl shadow-2xl p-8 md:p-12 max-w-2xl">
+              <div className="relative z-0 bg-white rounded-2xl shadow-2xl p-8 md:p-12 w-4/5">
                 <p className="text-gray-600 font-medium">High-end products</p>
                 <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mt-2">
                   Safe Electrical Tools
@@ -48,7 +48,7 @@ export default function Home() {
                   Shop Electric Items <ArrowRight className="ml-2" />
                 </Button>
               </div>
-              <div className="absolute top-1/2 -translate-y-1/2 right-0 w-full lg:w-3/5 max-w-3xl -mr-16 lg:mr-0">
+              <div className="absolute top-1/2 -translate-y-1/2 right-0 w-full lg:w-3/5 max-w-3xl -mr-16 lg:mr-0 z-10">
                 <Image
                   src="https://picsum.photos/800/600"
                   alt="Electrical toolkit"
