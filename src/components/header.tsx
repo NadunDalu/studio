@@ -48,8 +48,8 @@ export function Header() {
         </div>
       </div>
       {/* Main header */}
-      <div className="container flex h-20 items-center">
-        <Link href="#" className="flex items-center gap-2 mr-6 text-primary">
+      <div className="container flex h-20 items-center justify-between">
+        <Link href="#" className="flex items-center gap-2 text-primary">
           <Lightbulb className="h-8 w-8" />
           <span className="font-bold text-2xl tracking-wider">LIGHT</span>
         </Link>
@@ -75,7 +75,7 @@ export function Header() {
               )
           ))}
         </nav>
-        <div className="flex flex-1 items-center justify-end gap-2 sm:gap-4">
+        <div className="flex items-center gap-2 sm:gap-4">
           <Button variant="ghost" size="icon">
             <Search className="h-6 w-6" />
             <span className="sr-only">Search</span>

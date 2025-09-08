@@ -10,9 +10,9 @@ export function Footer() {
 
   return (
     <footer className="bg-muted/50">
-      <div className="container py-12">
+      <div className="container py-12 text-center md:text-left">
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4">
-          <div className="flex flex-col items-start gap-4">
+          <div className="flex flex-col items-center md:items-start gap-4">
             <Link href="#" className="flex items-center gap-2">
               <Zap className="h-6 w-6 text-primary" />
               <span className="font-bold text-lg">VoltSpark</span>
